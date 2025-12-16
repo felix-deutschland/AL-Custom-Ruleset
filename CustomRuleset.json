@@ -1,0 +1,10 @@
+{
+    "name": "BC PTE Custom Rules",
+    "rules": [
+        {
+            "id": "AA0215",
+            "action": "none",
+            "justification": "Ignore file naming conventions for PTE Customizations"
+        }
+    ]
+}
